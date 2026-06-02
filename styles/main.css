@@ -786,6 +786,20 @@ footer {
     
     .btn-group {
         flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-group .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .container {
+        padding: 0 1.25rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
     }
     
     .cursor {
