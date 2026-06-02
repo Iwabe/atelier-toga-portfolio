@@ -373,7 +373,7 @@ canvas.hero-shapes, canvas.cta-shapes {
 /* Services */
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 2rem;
 }
 
@@ -410,7 +410,7 @@ canvas.hero-shapes, canvas.cta-shapes {
 /* Portfolio */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 3rem;
 }
 
@@ -788,11 +788,50 @@ footer {
         flex-direction: column;
     }
     
-    .cursor, .cursor-follower {
+    .cursor {
         display: none; /* Disable custom cursor on mobile */
     }
     
     body {
         cursor: auto;
+    }
+    
+    .section-dark, .section-light {
+        padding: 5rem 0;
+    }
+    
+    .contact-wrapper {
+        padding: 3rem 1.5rem;
+    }
+    
+    .contact-content h2 {
+        font-size: 2.2rem;
+    }
+    
+    .services-grid, .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Large Screens */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+    
+    .hero h1 {
+        font-size: clamp(4rem, 6vw, 7rem);
+    }
+    
+    .section-title {
+        font-size: 4rem;
+    }
+    
+    .service-card {
+        padding: 4rem 3rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
     }
 }
