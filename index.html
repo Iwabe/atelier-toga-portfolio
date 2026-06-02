@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier Toga | Création Web Originale</title>
+    <meta name="description" content="Portfolio d'Atelier Toga, micro-entreprise spécialisée dans la création de sites web originaux, premium et sur-mesure.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Pacifico&family=Permanent+Marker&family=Caveat:wght@400;700&family=Cinzel:wght@400;700&family=Caveat+Brush&family=Gochi+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav class="navbar">
+        <div class="logo">Atelier <span>Toga</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#services">Expertise</a></li>
+            <li><a href="#portfolio">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <header id="home" class="hero section-dark">
+        <!-- Three.js 3D Canvas Background -->
+        <canvas id="hero-canvas" class="hero-shapes" aria-hidden="true"></canvas>
+        <div class="hero-content">
+            <h1 class="reveal-text">Créons des <span class="text-gradient">Expériences</span> Uniques</h1>
+            <p class="subtitle reveal-text delay-1">Je donne vie à vos idées avec des sites web sur-mesure, modernes et interactifs. Bienvenue dans l'Atelier Toga.</p>
+            <div class="btn-group reveal-text delay-2">
+                <a href="#portfolio" class="btn btn-primary">Découvrir mes projets</a>
+                <a href="#contact" class="btn btn-outline">Travaillons ensemble</a>
+            </div>
+        </div>
+        <div class="hero-background">
+            <img src="assets/images/hero_bg.png" alt="Abstract glowing background">
+            <div class="overlay"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <section id="services" class="services section-light">
+        <div class="container">
+            <h2 class="section-title reveal-scroll">Mon <span class="text-gradient">Expertise</span></h2>
+            <div class="services-grid">
+                <div class="service-card reveal-scroll">
+                    <div class="service-icon">✨</div>
+                    <h3>Design Premium</h3>
+                    <p>Des interfaces soignées, modernes et captivantes pour démarquer votre marque et retenir l'attention de vos visiteurs.</p>
+                </div>
+                <div class="service-card reveal-scroll delay-1">
+                    <div class="service-icon">⚡</div>
+                    <h3>Performances</h3>
+                    <p>Un code propre et optimisé pour garantir des temps de chargement ultra-rapides et une navigation fluide.</p>
+                </div>
+                <div class="service-card reveal-scroll delay-2">
+                    <div class="service-icon">📱</div>
+                    <h3>100% Responsive</h3>
+                    <p>Vos sites web s'adaptent parfaitement à tous les écrans : mobiles, tablettes et ordinateurs de bureau.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section-dark">
+        <div class="container">
+            <h2 class="section-title reveal-scroll">Mes <span class="text-gradient">Réalisations</span></h2>
+            <p class="section-subtitle reveal-scroll">Découvrez les derniers projets conçus par l'Atelier Toga.</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <a href="https://laviguerie.nino-chevrier.fr/" target="_blank" rel="noopener noreferrer" class="project-card reveal-scroll">
+                    <div class="project-image" style="background: #fff;">
+                        <img src="https://laviguerie.nino-chevrier.fr/images/logo.jpg" alt="La Viguerie" style="object-fit: contain; padding: 1.5rem;">
+                        <div class="project-overlay">
+                            <span class="view-project">Voir le site ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>La Viguerie</h3>
+                        <p>Restaurant franco-italien au cœur d'Aigues-Mortes. Design élégant et chaleureux.</p>
+                        <div class="tags">
+                            <span>Restauration</span>
+                            <span>Aigues-Mortes</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a href="https://pilipizza.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card reveal-scroll delay-1 project-pilipizza">
+                    <div class="project-image" style="background: #000;">
+                        <div class="tricolore-bar">
+                            <span class="green"></span>
+                            <span class="white"></span>
+                            <span class="red"></span>
+                        </div>
+                        <img src="assets/images/pili_logo.png" alt="Pilipizza" style="object-fit: contain; padding: 2rem;">
+                        <div class="project-overlay">
+                            <span class="view-project">Voir le site ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Pilipizza</h3>
+                        <p>Pizzeria italienne traditionnelle et distributeur 24/7 avec une interface moderne.</p>
+                        <div class="tags">
+                            <span>🇮🇹 Pizzeria</span>
+                            <span>Artisanale</span>
+                            <span>E-commerce</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a href="https://casa-loan.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card reveal-scroll delay-2">
+                    <div class="project-image" style="background: #c5b395;">
+                        <img src="assets/images/casaloan_logo.png" alt="Casa Loan" style="object-fit: cover;">
+                        <div class="project-overlay">
+                            <span class="view-project">Voir le site ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Casa Loan</h3>
+                        <p>Temple de la street food latino-américaine. Design immersif aux couleurs brutes.</p>
+                        <div class="tags">
+                            <span>Latino</span>
+                            <span>Street Food</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a href="https://le-saint-amour.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card reveal-scroll delay-1">
+                    <div class="project-image">
+                        <div class="project-logo logo-saintamour">
+                            <div class="gold-heart">
+                                <svg viewBox="0 0 100 100" width="36" height="36">
+                                    <path d="M 50 80 C 50 80 15 50 15 30 C 15 15 30 15 40 25 C 45 30 50 35 50 35 C 50 35 55 30 60 25 C 70 15 85 15 85 30 C 85 50 50 80 50 80 Z" fill="none" stroke-width="3" />
+                                </svg>
+                            </div>
+                            <div class="saintamour-title">Le Saint Amour</div>
+                            <div class="saintamour-sub">Restaurant Traditionnel</div>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="view-project">Voir le site ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Le Saint Amour</h3>
+                        <p>Restaurant traditionnel et spécialités de Camargue. Interface conviviale et authentique.</p>
+                        <div class="tags">
+                            <span>Traditionnel</span>
+                            <span>Camargue</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-light">
+        <!-- 3D Canvas for CTA background -->
+        <canvas id="cta-canvas" class="cta-shapes" aria-hidden="true"></canvas>
+        <div class="container">
+            <div class="contact-wrapper reveal-scroll">
+                <div class="contact-content">
+                    <h2>Prêt à lancer votre <span class="text-gradient">Projet</span> ?</h2>
+                    <p>Discutons de vos idées. Atelier Toga est là pour vous accompagner de la conception à la mise en ligne.</p>
+                    <a href="mailto:contact@ateliertoga.com" class="btn btn-primary lg">Me contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Atelier <span>Toga</span></div>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Dribbble</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Atelier Toga. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="scripts/three-bg.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+</html>
